@@ -1,0 +1,51 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #333;
+    color: white;
+    padding: 30px;
+}
+
+/* Main Section */
+.main {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.column {
+    background-color: white;
+    padding: 20px;
+    width: 25%;
+    border-radius: 5px;
+}
+
+/* Call To Action */
+.cta {
+    background-color: #007BFF;
+    color: white;
+    padding: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: white;
+    color: #007BFF;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}

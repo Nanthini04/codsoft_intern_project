@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Header */
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+h2 {
+    color: #333;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+/* Resume Link */
+a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: rgb(192, 199, 115);
+    text-align: center;
+    padding: 15px;
+}
+
